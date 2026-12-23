@@ -1,7 +1,7 @@
 {
- "version": "2.0.0",
- "datei": "Scheitelpunkt-2.0.0.exe",
- "sha256": "2e344fc78dc15c4aa47791b87298f91061d4bcf0208a23f378d4d4db0b0053f4",
- "groesse": 50342602,
- "text": "Komplett neuer Look, animiertes Runden-Duell, Boxenfunk, Rennverlauf, Fahrerprofil und Rennkarte zum Teilen."
+ "version": "2.1.0",
+ "datei": "Scheitelpunkt-2.1.0.exe",
+ "sha256": "96cc6a064c511a9f2367f3fffb1f67ce056c4a60bc567ecff3aef044f2a51858",
+ "groesse": 50380719,
+ "text": "Neuer, aufgeräumter Look. Dazu Rennfilm, Fahrstil, Fortschritt, Spickzettel mit Spritrechner, Notizen und Pokale. Korrigiert: Positionen je Runde."
 }
