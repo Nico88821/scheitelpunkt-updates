@@ -1,7 +1,7 @@
 {
- "version": "2.3.0",
- "datei": "Scheitelpunkt-2.3.0.exe",
- "sha256": "95a7f80f477b8cf2c4c4465c6c98100bcdc772050f2c359d0da9903b15796072",
- "groesse": 50955438,
- "text": "Neues Aussehen mit eigenen Bildern, neue Startseite, Streckenbuch mit deinen Bestzeiten und Fahrzeit je Woche"
+ "version": "2.4.0",
+ "datei": "Scheitelpunkt-2.4.0.exe",
+ "sha256": "9f815f98eb8638fa2717f39b45284ff02d4dc3d2640cd5ba3fa3ce26a751fd46",
+ "groesse": 51250494,
+ "text": "Setup direkt am Auto, jede Kurve als Zeichnung, Pokale, Strecken bei Rennen finden und kein Absturz mehr bei sehr kurzen Aufzeichnungen"
 }
