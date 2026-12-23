@@ -1,7 +1,7 @@
 {
- "version": "2.1.0",
- "datei": "Scheitelpunkt-2.1.0.exe",
- "sha256": "96cc6a064c511a9f2367f3fffb1f67ce056c4a60bc567ecff3aef044f2a51858",
- "groesse": 50380719,
- "text": "Neuer, aufgeräumter Look. Dazu Rennfilm, Fahrstil, Fortschritt, Spickzettel mit Spritrechner, Notizen und Pokale. Korrigiert: Positionen je Runde."
+ "version": "2.2.0",
+ "datei": "Scheitelpunkt-2.2.0.exe",
+ "sha256": "18b0fc5924e7abcd3ee485476a323169304679c5aae0a3281c3cce2264119200",
+ "groesse": 50416429,
+ "text": "Renningenieur nach jeder Fahrt, Training mit Ziel, Setup-Vergleich, Duell gegen Freunde, Tempo über die Distanz und Rückblick als Bild"
 }
