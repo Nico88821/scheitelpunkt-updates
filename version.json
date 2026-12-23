@@ -1,7 +1,7 @@
 {
- "version": "1.1.0",
- "datei": "Scheitelpunkt-1.1.0.exe",
- "sha256": "d194f4877a188126939ada9c6ec0fd78c15b1693adbbed4ba88cd50e9330e724",
- "groesse": 50148335,
- "text": "Automatische Aktualisierung, bessere Erklärung bei Drehern nach einer Berührung."
+ "version": "2.0.0",
+ "datei": "Scheitelpunkt-2.0.0.exe",
+ "sha256": "2e344fc78dc15c4aa47791b87298f91061d4bcf0208a23f378d4d4db0b0053f4",
+ "groesse": 50342602,
+ "text": "Komplett neuer Look, animiertes Runden-Duell, Boxenfunk, Rennverlauf, Fahrerprofil und Rennkarte zum Teilen."
 }
