@@ -1,7 +1,7 @@
 {
- "version": "2.5.1",
- "datei": "Scheitelpunkt-2.5.1.exe",
- "sha256": "ce9a4fbcca8d4bb02b6b07f5c55189dad0ece75c2633aa9f169236a61a288170",
- "groesse": 51293276,
- "text": "Verbessert: Die iPad-Ansicht hört beim Einsteigen auf zu rechnen. Vorfallpunkte von vor der Aufnahme werden richtig angezeigt."
+ "version": "2.6.0",
+ "datei": "Scheitelpunkt-2.6.0.exe",
+ "sha256": "918b071156df7be14b9be6d501552aa6e1232c483e9f855401a46240334de6b6",
+ "groesse": 51330587,
+ "text": "Neu: Seite „Räder und Reifen“, Rundentabelle für Excel und Sicherung deiner Notizen und Ziele. Notizen sind jetzt besser geschützt."
 }
